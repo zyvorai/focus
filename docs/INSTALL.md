@@ -31,4 +31,10 @@ Open **System Settings > Privacy & Security** to change any of them later.
 
 ## Uninstall
 
-Quit Focus Profiles and delete it from Applications. Your profiles are plain files in `~/Library/Application Support/Focus Profiles/Profiles/`; delete that folder to remove them.
+If you turned on launch at login, turn it off first. Then quit Focus Profiles and delete it from Applications.
+
+Deleting the app leaves your data in place. To erase everything, also delete:
+
+- `~/Library/Application Support/Focus Profiles/` (your profiles are plain files in `Profiles/`; a licence key may be stored here too)
+- `~/Library/Preferences/dev.zyvor.focusprofiles.plist` (settings)
+- the Keychain item `dev.zyvor.focus.licence`, if you entered a licence key
