@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/social/focus-banner-dark.png">
-  <img src="docs/social/focus-banner-light.png" width="840" alt="Focus Profiles: one hotkey, your whole working context.">
-</picture>
+<img src="docs/assets/hero.svg" width="100%" alt="Focus Profiles: one hotkey, your whole working context.">
 
 [![Release](https://img.shields.io/github/v/release/zyvorai/focus?label=release&color=0071e3)](https://github.com/zyvorai/focus/releases)
 [![License: Zyvor Production Licence v2.0](https://img.shields.io/badge/license-Zyvor_Production_Licence_v2.0-0071e3)](LICENSE)
