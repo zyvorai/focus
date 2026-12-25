@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.2.1
+
+- Deleting a profile asks you to confirm first; untitled profiles get a label; the no-permission message is clearer.
+- A profile that names an app that is not installed no longer plans a window for it, and a bad app id is named in the message.
+- A profile file without an id gets a stable identity, and the app says what is wrong with a profile file it cannot use.
+
 ## v0.2.0 - 2026-11-23
 
 First public release (trial). Requires macOS 27 or later, Apple silicon.
