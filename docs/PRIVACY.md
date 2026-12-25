@@ -3,7 +3,7 @@
 - **No network.** Focus Profiles contains no networking code, and its only entitlement is Automation (`com.apple.security.automation.apple-events`). It is **not** sandboxed. Verify:
 
 ```
-codesign -d --entitlements - "/Applications/Focus Profiles.app"
+codesign -d --entitlements - /Applications/FocusProfiles.app
 ```
 
 - **What it touches.** Window positions and sizes of the apps your profiles name (Accessibility); new terminal windows and browser tabs (Automation: Terminal, iTerm2, Safari, Google Chrome); `scutil --nc` for a VPN; `kubectl config use-context` for the kube context. Nothing is sent anywhere.

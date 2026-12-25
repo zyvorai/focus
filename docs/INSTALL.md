@@ -4,14 +4,14 @@ Requires macOS 27 or later on Apple silicon. Focus Profiles is a menu-bar app wi
 
 ## 1. Download and verify
 
-Download [FocusProfiles-0.2.0.dmg](https://github.com/zyvorai/focus/releases/download/v0.2.0/FocusProfiles-0.2.0.dmg) and its `.sha256` file from the [release page](https://github.com/zyvorai/focus/releases/tag/v0.2.0). The DMG is Developer ID signed and notarized by Apple.
+Download [FocusProfiles-0.2.1.dmg](https://github.com/zyvorai/focus/releases/download/v0.2.1/FocusProfiles-0.2.1.dmg) and its `.sha256` file from the [release page](https://github.com/zyvorai/focus/releases/tag/v0.2.1). The DMG is Developer ID signed and notarized by Apple.
 
 ```
-shasum -a 256 -c FocusProfiles-0.2.0.dmg.sha256
-xcrun stapler validate FocusProfiles-0.2.0.dmg
+shasum -a 256 -c FocusProfiles-0.2.1.dmg.sha256
+xcrun stapler validate FocusProfiles-0.2.1.dmg
 ```
 
-SHA-256 of this release: `bfabd31ff93479f6d71ed8000e0466dc6ae0bed42471c94b9b91a316d098a850`.
+SHA-256 of this release: `05d1ab241fec9b9665009df6d869bf1d7d00af7b9f9e6b1b70ac1b5963d1a5bc`.
 
 ## 2. Install
 

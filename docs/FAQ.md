@@ -14,7 +14,7 @@ Accessibility, to move windows: asked when you first switch a profile that place
 
 **Does it send anything over the network?**
 
-No. It contains no networking code and its only entitlement is Automation. Check with `codesign -d --entitlements - "/Applications/Focus Profiles.app"`. It is not sandboxed.
+No. It contains no networking code and its only entitlement is Automation. Check with `codesign -d --entitlements - /Applications/FocusProfiles.app`. It is not sandboxed.
 
 **Does it read my windows, tabs or terminal output?**
 
