@@ -9,6 +9,8 @@
 
 </div>
 
+**Switch projects with one keystroke, and see what it will do before it does it.**
+
 A native macOS menu-bar app. One profile per project, one hotkey per profile, and a dry run that shows what a switch would do before it does anything.
 
 ## Quickstart
@@ -25,15 +27,63 @@ For a 30-day trial key, write to [sales@zyvor.dev](mailto:sales@zyvor.dev?subjec
 
 ## What you get
 
-| A profile can | How |
-|---|---|
-| **Place windows** | Through the Accessibility API (no private Spaces API). Positions are fractions of the main display's usable area. **Switch Back** restores the windows the last switch moved. |
-| **Open terminals and tabs** | Terminal windows in a folder running a command (Terminal or iTerm2), and browser tabs in Safari or Google Chrome (http and https only). |
-| **Set the network context** | Connect or disconnect a VPN from System Settings (`scutil --nc`) and switch the kube context (`kubectl config use-context`). |
-| **Open things** | Files, folders and pages, optionally in a chosen app. It can also run Apple Shortcuts and hide the other apps. |
-| **Dry run** | `FocusProfiles --dry-run`, or the Dry Run button, prints what a switch would do, including what would be skipped. It moves, launches and prompts for nothing. |
-| **Permissions when needed** | Accessibility and per-app Automation are asked when a profile first needs them. Refused steps are skipped and listed; the rest still runs. |
-| **Plain files** | One JSON file per profile in `~/Library/Application Support/Focus Profiles/Profiles/`. |
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**Place windows**
+
+Through the Accessibility API (no private Spaces API). Positions are fractions of the main display's usable area. **Switch Back** restores the windows the last switch moved.
+
+</td>
+<td width="33%" valign="top">
+
+**Open terminals and tabs**
+
+Terminal windows in a folder running a command (Terminal or iTerm2), and browser tabs in Safari or Google Chrome (http and https only).
+
+</td>
+<td width="33%" valign="top">
+
+**Set the network context**
+
+Connect or disconnect a VPN from System Settings (`scutil --nc`) and switch the kube context (`kubectl config use-context`).
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Open things**
+
+Files, folders and pages, optionally in a chosen app. It can also run Apple Shortcuts and hide the other apps.
+
+</td>
+<td width="33%" valign="top">
+
+**Dry run**
+
+`FocusProfiles --dry-run`, or the Dry Run button, prints what a switch would do, including what would be skipped. It moves, launches and prompts for nothing.
+
+</td>
+<td width="33%" valign="top">
+
+**Permissions when needed**
+
+Accessibility and per-app Automation are asked when a profile first needs them. Refused steps are skipped and listed; the rest still runs.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Plain files**
+
+One JSON file per profile in `~/Library/Application Support/Focus Profiles/Profiles/`.
+
+</td>
+</tr>
+</table>
 
 ## Privacy
 
