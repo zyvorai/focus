@@ -109,7 +109,7 @@ One JSON file per profile in `~/Library/Application Support/Focus Profiles/Profi
 
 **The Focus Profiles source code is private.** This repository holds documentation and the website.
 
-Copyright © 2026 Zyvor AI Labs Private Limited · [zyvor.dev](https://zyvor.dev)
+Copyright © 2027 Zyvor AI Labs Private Limited · [zyvor.dev](https://zyvor.dev)
 
 ## Licence
 
